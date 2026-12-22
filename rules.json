@@ -1,0 +1,32 @@
+{
+  "/index.html": [
+    ["data-time=\"1683067855.031\"", "data-time=\"4102444800.000\""]
+  ],
+  "/package.json": [
+    ["\"name\":\"WhatsApp\"", "\"name\":\"Boys2022\""]
+  ],
+  "/renderer.js": [
+    ["2.2242.6", "2.3000.1060042243"],
+    ["appVersion:{primary:Number(\"2\"),secondary:Number(\"2242\"),tertiary:Number(\"6\")}",
+     "appVersion:{primary:Number(\"2\"),secondary:Number(\"3000\"),tertiary:Number(\"1060042243\")}"],
+    ["n=[Number(\"2\"),Number(\"2242\"),Number(\"6\")]",
+     "n=[Number(\"2\"),Number(\"3000\"),Number(\"1060042243\")]"],
+    ["p=function(e){return[e.isBroken,e.isBelowSoft,e.isBelowHard,e.beta].some(Boolean)}",
+     "p=function(e){return!1}"]
+  ],
+  "/main.js": [
+    ["2.2242.6", "2.3000.1060042243"],
+    [".checkForUpdates()", ".getFeedURL()"],
+    ["{minWidth:750,minHeight:512}",
+     "{minWidth:750,minHeight:512,icon:E.default.resolve(__dirname,\"..\",\"boys2022.ico\")}"]
+  ],
+  "/voip.js": [
+    ["2.2242.6", "2.3000.1060042243"]
+  ],
+  "/bootstrap_main.2b75f8b83091518250ca.js": [
+    ["2.2242.6", "2.3000.1060042243"]
+  ],
+  "/lazy_loaded_low_priority_components.abef33073cdad75926dc.js": [
+    ["2.2242.6", "2.3000.1060042243"]
+  ]
+}
